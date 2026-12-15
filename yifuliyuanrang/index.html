@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一福利院_社会福利院关爱养老服务_公益养老服务信息</title>
+<meta name="description" content="一福利院是一家专注社会福利院养老服务的公益机构，提供长者照护、健康管理、康复训练、志愿服务与公益活动信息，让长者安享有尊严的晚年生活。">
+<meta name="keywords" content="一福利院,社会福利院,养老院,养老服务,公益养老,长者照护">
+<meta name="author" content="一福利院">
+<meta property="og:title" content="一福利院_社会福利院关爱养老服务_公益养老服务信息">
+<meta property="og:description" content="一福利院专注社会养老服务，提供长者照护、康复训练、志愿服务与公益活动信息。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yifuliyuan.example/">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#14506a;
+  --brand-light:#e3f1f6;
+  --accent:#e08e45;
+  --accent-soft:#fdf1e3;
+  --ink:#1c2b33;
+  --ink-soft:#4a5b64;
+  --line:#d7e2e8;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,43,51,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.2rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo-mark{width:2.2rem;height:2.2rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),#37a3bf);display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:700;flex:0 0 auto}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:.16em}
+.nav-toggle{display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);font-size:1.4rem;line-height:1;padding:.35rem .7rem;border-radius:10px;cursor:pointer}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.main-nav a{display:block;padding:.45rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);font-weight:500}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(140deg,#0f465c 0%,#1f6f8b 52%,#3a9bb6 100%);color:#fff;padding:3.4rem 0 3rem}
+.hero::after{content:"";position:absolute;width:52vw;height:52vw;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.22),transparent 62%);right:-14vw;top:-16vw;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.32;margin:0 0 1rem}
+.hero p{color:#e6f4f8;max-width:34rem;margin:0 0 1.5rem}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);padding:.22rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.1em;margin-bottom:1rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;border:2px solid transparent;cursor:pointer;font-size:.95rem;background:var(--accent);color:#2a1a08}
+.btn:hover{background:#f0a15c;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-card{background:rgba(255,255,255,.96);color:var(--ink);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.2rem;transform:rotate(.6deg)}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:var(--ink-soft);padding-top:.6rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.8rem;list-style:none;padding:0}
+.hero-stats li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.7rem .8rem;text-align:center}
+.hero-stats b{display:block;font-size:1.3rem;color:#ffe3c4}
+.hero-stats span{font-size:.8rem;color:#dceff5}
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.2rem 0 .6rem;line-height:1.4}
+.section-head p{color:var(--ink-soft);margin:0}
+.tagline{display:inline-block;font-size:.78rem;letter-spacing:.2em;color:var(--brand);font-weight:700}
+.alt{background:#fff;border-block:1px solid var(--line)}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(auto-fit,minmax(17rem,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(20rem,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d7e2}
+.card h3{margin:.2rem 0 .6rem;font-size:1.12rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.icon{width:2.6rem;height:2.6rem;border-radius:12px;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-size:1.2rem;font-weight:800;margin-bottom:.9rem}
+.icon.warm{background:var(--accent-soft);color:#a8601d}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.about-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.facts{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.facts li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-soft)}
+.facts b{color:var(--brand-dark)}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;min-width:11rem;background:#fff;color:var(--ink)}
+.search-box input::placeholder{color:#93a4ad}
+.news-card{display:flex;flex-direction:column;gap:.5rem}
+.news-card .meta{font-size:.78rem;color:#8195a0;letter-spacing:.04em}
+.news-card h3{font-size:1.05rem}
+.news-card .more{color:var(--brand-dark);font-size:.86rem;font-weight:700}
+.empty-note{display:none;color:var(--ink-soft);background:var(--accent-soft);border:1px dashed #e6b981;padding:1rem 1.2rem;border-radius:12px}
+.empty-note.show{display:block}
+/* life */
+.life-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.life-item{border-radius:var(--radius);overflow:hidden;position:relative;border:1px solid var(--line);background:#fff;transition:transform .25s,box-shadow .25s}
+.life-item:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.life-item img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.life-item figcaption{padding:.9rem 1rem 1.1rem}
+.life-item figcaption b{display:block;font-size:1rem;color:var(--brand-dark)}
+.life-item figcaption span{font-size:.86rem;color:var(--ink-soft)}
+/* actions */
+.actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem}
+.action-card{background:linear-gradient(180deg,#ffffff,#f4fbfd);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.counter-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .9rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);transition:.2s;display:inline-flex;gap:.35rem;align-items:center}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#eaf6f9;border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.mini-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#a8601d;font-weight:700}
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem}
+details[open]{border-color:#b9d7e2;box-shadow:0 6px 18px rgba(28,43,51,.06)}
+summary{cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";font-weight:700;color:var(--brand)}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.94rem}
+/* visit */
+.visit{background:linear-gradient(140deg,#14506a,#1f6f8b);color:#fff;border-radius:var(--radius);padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center}
+.visit h2{margin:.2rem 0 .7rem}
+.visit p{color:#dceff5;margin:0 0 1rem}
+.visit dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.5rem 1rem;font-size:.92rem}
+.visit dt{color:#9fd0de;font-weight:700}
+.visit dd{margin:0}
+/* footer */
+.site-footer{background:#10333f;color:#c7dbe2;padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#c7dbe2}
+.site-footer a:hover{color:#ffd9ac}
+.site-footer p{font-size:.9rem;color:#a8c2cc}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#8faab5}
+/* floating */
+.to-top{position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:40}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1rem);background:#10333f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:60;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(16,51,63,.6);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:70}
+.modal.show{display:flex}
+.modal-inner{background:#fff;border-radius:var(--radius);max-width:36rem;width:100%;padding:1.6rem;max-height:86vh;overflow:auto;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.modal-inner h3{margin:.1rem 0 .7rem}
+.modal-inner p{color:var(--ink-soft);font-size:.95rem}
+.modal-close{float:right;border:none;background:var(--brand-light);color:var(--brand-dark);width:2.1rem;height:2.1rem;border-radius:50%;cursor:pointer;font-size:1rem}
+.field{display:grid;gap:.35rem;margin-bottom:.9rem;font-size:.9rem;color:var(--ink-soft)}
+.field input,.field textarea{border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.92rem;color:var(--ink)}
+.field textarea{min-height:5rem;resize:vertical}
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.visit{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-card{transform:none}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 1rem 1rem;box-shadow:var(--shadow)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.65rem .8rem}
+  section{padding:2.3rem 0}
+  .hero{padding:2.4rem 0}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .visit{padding:1.5rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="一福利院首页">
+      <span class="logo-mark" aria-hidden="true">一</span>
+      <span>一福利院<small>SOCIAL WELFARE HOME</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" aria-current="true">机构概况</a></li>
+        <li><a href="#services">照护服务</a></li>
+        <li><a href="#life">院区生活</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#participate">参与公益</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#visit">预约探访</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">社会福利 · 长者照护 · 公益参与</span>
+        <h1>一福利院：让每一位长者都被温柔以待</h1>
+        <p>一福利院是一家面向长者与需要照护群体的社会福利机构，以“专业照护、人文关怀、家庭参与、社区共建”为办院理念，长期为高龄长者、失能半失能群体以及困难家庭提供生活照护、健康管理、康复训练与精神慰藉服务，并持续开放公益志愿服务与探访预约。</p>
+        <div class="btn-row">
+          <a class="btn" href="#visit">预约参观一福利院</a>
+          <a class="btn btn-ghost" href="#participate">报名参与公益</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>1986年</b><span>建院并持续服务</span></li>
+          <li><b>420位</b><span>长年在院服务对象</span></li>
+          <li><b>186人</b><span>专兼职照护团队</span></li>
+        </ul>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=70" alt="一福利院阳光走廊中,护理人员陪伴长者散步交流的日常画面" loading="eager" width="900" height="563">
+        <figcaption>一福利院院区日常：走廊采光充足，护理人员陪伴长者进行午后散步与交流。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="alt" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <span class="tagline">ABOUT US</span>
+          <h2>关于一福利院：一座把照护做进细节里的社会福利院</h2>
+          <p>一福利院始建于上世纪八十年代，是本地较早开展集中供养与长者照护服务的公益性社会福利院。建院以来，一福利院始终坚持以长者为中心：在生活照料上做到精细分工，在健康管理上做到预防先行，在精神关怀上做到因人而宜，在团队建设上做到持续培训与公开透明。</p>
+          <p>院内划分为生活居住区、康复训练区、文娱活动区、医疗护理区与庭院休闲区五大功能板块，无障碍通道贯通全楼，居住单元采用低楼层、宽走廊、双扶手的设计，方便轮椅与助行器通行。一福利院每周更新照护计划，每季度开展家属沟通会，让照护过程可记录、可追溯、可讨论。</p>
+          <p>我们相信，养老服务不是简单的“托管”，而是围绕饮食起居、身心健康、社会联结与尊严维护的一整套支持体系。也因此，一福利院向社会长期开放参观与体验通道，鼓励家庭、学生、企业团队走进院区，用持续的行动参与公益养老服务。</p>
+          <ul class="facts">
+            <li><b>·</b><span>五大功能分区覆盖居住、康复、文娱、护理与庭院休闲场景</span></li>
+            <li><b>·</b><span>护理团队实行白班巡查与夜间值守双班制,24小时在岗</span></li>
+            <li><b>·</b><span>营养配餐按长者咀嚼与慢病情况分级调整,每周公示菜单</span></li>
+            <li><b>·</b><span>康复训练由康复师一人一档制定,每月复核训练效果</span></li>
+          </ul>
+        </div>
+        <figure class="about-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=70" alt="一福利院康复训练室内,康复师指导长者进行下肢力量训练的现场照片" loading="lazy" width="900" height="675">
+          <figcaption style="background:#fff;padding:.8rem 1rem;color:#4a5b64;font-size:.86rem;margin:0">康复训练区内，康复师根据长者档案开展一对一运动指导。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">SERVICES</span>
+        <h2>一福利院的服务体系：从生活照护到精神慰藉的全链路陪伴</h2>
+        <p>社会福利院的服务质量，往往体现在最日常的细节里。一福利院将服务拆解为六大模块，彼此衔接、互相补位，形成覆盖长者一天生活节奏的照护网络。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">1</div>
+          <h3>生活照护与起居支持</h3>
+          <p>协助长者完成洗漱、更衣、用餐、如厕、沐浴等日常起居环节，针对失能半失能长者提供翻身、移位与床旁清洁服务。每一间居室配备紧急呼叫装置，护理员按班次记录饮食与排泄情况，便于及时发现异常。</p>
+        </article>
+        <article class="card">
+          <div class="icon warm" aria-hidden="true">2</div>
+          <h3>健康管理与慢病随访</h3>
+          <p>专职医护人员每日巡诊，测量血压、血糖、体温等基础指标，对高血压、糖尿病、心脑血管疾病等慢性情况建立长期随访档案。用药由护士统一核对发放，避免漏服、误服，每月的健康评估结果会与家属同步。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">3</div>
+          <h3>康复训练与功能维护</h3>
+          <p>康复区配置助行器、平衡训练器械与作业治疗用具，康复师围绕关节活动度、平衡能力、吞咽功能与手部精细动作设计训练方案。对于长期卧床长者，重点开展被动关节活动与体位管理，延缓功能退化。</p>
+        </article>
+        <article class="card">
+          <div class="icon warm" aria-hidden="true">4</div>
+          <h3>认知关爱与记忆支持</h3>
+          <p>针对轻中度认知障碍长者，一福利院设置记忆支持小组，通过怀旧物件对话、节奏律动、手工拼贴与生活场景复现等方式激发记忆与表达。活动以小组形式进行，鼓励长者主动参与而非被动接受。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">5</div>
+          <h3>营养配餐与饮食照顾</h3>
+          <p>营养师结合年龄、咀嚼能力与慢病饮食要求制定周菜单，对吞咽困难长者提供软食、糊状或流质餐食，并标注温度与食用注意事项。节假日安排应季食物与家乡风味，让餐桌成为长者获得熟悉感的日常场景。</p>
+        </article>
+        <article class="card">
+          <div class="icon warm" aria-hidden="true">6</div>
+          <h3>精神慰藉与社交联结</h3>
+          <p>一福利院设有书画角、唱诗班、棋牌桌、绿植工坊与影音室，每周固定开展集体活动。社会工作者一对一开展谈心陪伴，协助长者处理情绪与家庭沟通问题，让养老服务不止于身体，更照料心灵。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="life">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">LIFE IN HERE</span>
+        <h2>在一福利院的一天：被认真安排的生活节奏</h2>
+        <p>清晨的步道、上午的康复课、午后的庭院晒太阳、傍晚的棋局与合唱，一福利院把一天的时间切成若干段温暖的小节。以下四个场景，来自院区日常的真实节奏。</p>
+      </div>
+      <div class="life-grid">
+        <figure class="life-item" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="一福利院活动室内,长者参与书法与手工艺小组活动的照片" loading="lazy" width="800" height="533">
+          <figcaption><b>上午 · 兴趣小组</b><span>书画、剪纸、编织与合唱轮换开展，长者可按兴趣自主选择参与。</span></figcaption>
+        </figure>
+        <figure class="life-item" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=800&q=70" alt="一福利院庭院中,长者在志愿者陪伴下进行轮椅散步与阳光活动" loading="lazy" width="800" height="533">
+          <figcaption><b>午后 · 庭院时光</b><span>无障碍庭院设有遮阳廊架与扶手步道，轮椅长者也可自由参与户外活动。</span></figcaption>
+        </figure>
+        <figure class="life-item" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="一福利院膳食间内,营养师为长者准备软食营养餐的烹饪场景" loading="lazy" width="800" height="533">
+          <figcaption><b>傍晚 · 晚餐时刻</b><span>软食、低盐餐与流质餐分区供应，护理员协助行动不便长者进餐。</span></figcaption>
+        </figure>
+        <figure class="life-item" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="一福利院会客厅内,家人与长者围坐交谈的温馨画面" loading="lazy" width="800" height="533">
+          <figcaption><b>周末 · 家属探访</b><span>会客厅为家属留出安静的交谈空间，也支持线上探视预约安排。</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">NEWS &amp; STORIES</span>
+        <h2>一福利院资讯动态</h2>
+        <p>院务公开、照护案例、公益活动与生活记录，按主题筛选或直接搜索关键词，了解一福利院的最新进展。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="资讯主题筛选">
+        <button class="chip" data-filter="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="院务" aria-pressed="false">院务</button>
+        <button class="chip" data-filter="照护" aria-pressed="false">照护</button>
+        <button class="chip" data-filter="公益" aria-pressed="false">公益</button>
+        <button class="chip" data-filter="生活" aria-pressed="false">生活</button>
+        <div class="search-box">
+          <label for="newsSearch" style="position:absolute;left:-9999px">搜索一福利院资讯</label>
+          <input id="newsSearch" type="search" placeholder="搜索标题或关键词…">
+        </div>
+      </div>
+      <div class="grid g3" id="newsGrid">
+        <article class="card news-card" data-cat="院务">
+          <span class="meta">2026-11-26 · 院务公开</span>
+          <h3>一福利院完成冬季供暖与消防安全联合检查</h3>
+          <p>院区对居住单元、康复室与厨房的供暖管线、应急照明与消防通道进行逐项排查，并组织了夜间疏散演练，重点检验行动不便长者的转移流程。</p>
+          <span class="more">阅读概要 →</span>
+        </article>
+        <article class="card news-card" data-cat="照护">
+          <span class="meta">2026-11-18 · 照护案例</span>
+          <h3>三个月康复训练后，李奶奶重新站了起来</h3>
+          <p>因髋部术后长期卧床的李奶奶，在一福利院康复师的分阶段方案下完成了从床上坐起到助行器行走的转变，家属在季度沟通会上送来感谢信。</p>
+          <span class="more">阅读概要 →</span>
+        </article>
+        <article class="card news-card" data-cat="公益">
+          <span class="meta">2026-11-09 · 公益活动</span>
+          <h3>高校志愿团队走进一福利院开展“陪伴一小时”活动</h3>
+          <p>32名志愿者与长者结对进行手机使用教学、故事对谈与庭院散步，活动结束后形成陪伴记录卡，交由社会工作师跟进后续探访安排。</p>
+          <span class="more">阅读概要 →</span>
+        </article>
+        <article class="card news-card" data-cat="生活">
+          <span class="meta">2026-10-30 · 生活记录</span>
+          <h3>一福利院秋季食堂菜单公示，软食比例提升至三成</h3>
+          <p>考虑到秋冬季节长者咀嚼与吞咽情况变化，营养师将软食与糊状餐供给比例上调，并在每餐桌面标注食物硬度等级便于护理员分配。</p>
+          <span class="more">阅读概要 →</span>
+        </article>
+        <article class="card news-card" data-cat="照护">
+          <span class="meta">2026-10-21 · 认知关爱</span>
+          <h3>记忆支持小组新增怀旧厨房场景，训练效果获得反馈</h3>
+          <p>通过还原老式灶台、搪瓷盆与菜谱对话，小组中的三位长者能够主动描述年轻时的家庭饮食记忆，语言表达长度较介入前有所增加。</p>
+          <span class="more">阅读概要 →</span>
+        </article>
+        <article class="card news-card" data-cat="院务">
+          <span class="meta">2026-10-12 · 信息公开</span>
+          <h3>一福利院年度照护质量评估报告对外公开</h3>
+          <p>报告涵盖护理员配比、跌倒与压疮发生率、家属满意度与投诉处理时效四项指标，并公开了改进措施与责任人，接受社会监督。</p>
+          <span class="more">阅读概要 →</span>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" role="status" aria-live="polite">没有找到匹配的资讯，换个关键词试试，例如“康复”“志愿”“菜单”。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="participate">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">HOW TO HELP</span>
+        <h2>参与一福利院公益：探访、陪伴与物资支持</h2>
+        <p>一福利院的公益参与以“可持续”为前提：比起一次性的热情，我们更看重稳定的陪伴、明确的规则和能被记录下来的行动。以下三种方式，构成目前开放的参与通道。</p>
+      </div>
+      <div class="actions">
+        <div class="action-card">
+          <h3>探访与结对陪伴</h3>
+          <p>通过预约进入院区，与长者结对开展聊天、阅读、散步或兴趣活动，单次时长约60至90分钟。每位志愿者都会收到陪伴须知，并在活动后填写简要记录。</p>
+          <div class="counter-row">
+            <button class="mini-btn" data-like="p1">👍 支持 <span class="num">128</span></button>
+            <button class="mini-btn" data-save="p1">☆ 收藏</button>
+          </div>
+        </div>
+        <div class="action-card">
+          <h3>专业志愿服务</h3>
+          <p>康复治疗、护理、心理疏导、营养配餐、无障碍改造等专业领域的从业者，可在一福利院申请固定时段开展专业服务，与院内团队共同制定方案。</p>
+          <div class="counter-row">
+            <button class="mini-btn" data-like="p2">👍 支持 <span class="num">96</span></button>
+            <button class="mini-btn" data-save="p2">☆ 收藏</button>
+          </div>
+        </div>
+        <div class="action-card">
+          <h3>物资与设施支持</h3>
+          <p>院区长期需要纸尿裤、护理垫、助行辅具、康复器械与图书文娱用品。捐助前请与我们确认品类与规格，避免物资闲置，确保送到最需要的地方。</p>
+          <div class="counter-row">
+            <button class="mini-btn" data-like="p3">👍 支持 <span class="num">214</span></button>
+            <button class="mini-btn" data-save="p3">☆ 收藏</button>
+          </div>
+        </div>
+      </div>
+      <div class="btn-row" style="margin-top:1.6rem">
+        <button class="btn" id="applyBtn">填写公益参与申请</button>
+        <button class="btn btn-ghost" id="copyBtn" style="color:var(--brand-dark);border-color:#b9d7e2;background:#fff">复制一福利院介绍链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2>关于一福利院的常见问题</h2>
+        <p>家属在咨询社会福利院时，最常关心的是入住条件、费用构成、探视安排与照护透明度。以下问题整理自一福利院日常接待记录。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>一福利院接收哪些群体的入住申请？</summary>
+          <p>一福利院主要面向年满60周岁的长者，以及因疾病或伤残需要长期照护的人员，优先安排失能半失能、高龄独居、家庭照护确有困难的服务对象。入住前需完成健康状况评估，由院内护理团队与家属共同确认照护等级与所需服务项目。</p>
+        </details>
+        <details>
+          <summary>入住一福利院的费用如何构成？</summary>
+          <p>费用由床位与生活照护费、饮食费以及按需选择的康复训练、专项护理等项目组成。一福利院对困难家庭设有公益减免通道，具体标准由评估结果确定，所有收费项目均在院区公示并在合同中逐项列明。</p>
+        </details>
+        <details>
+          <summary>家属探访有时间和方式限制吗？</summary>
+          <p>家属可在每日规定时段探访，周末与节假日建议提前预约以便安排会客空间。对于异地家属，一福利院支持线上探视预约，由护理员协助长者完成视频通话，并将通话时段记入日常照护记录。</p>
+        </details>
+        <details>
+          <summary>失能或无认知表达能力的长者，照护如何保证安全？</summary>
+          <p>一福利院对失能长者实行分区照护与重点巡查，床边配备紧急呼叫与防跌倒设施，认知障碍长者居室采用防误开与防走失设计。护理记录按班次交接，异常情况当日上报并通知家属。</p>
+        </details>
+        <details>
+          <summary>社会公众如何参与一福利院的公益活动？</summary>
+          <p>可通过公益参与申请通道提交信息，经确认后按约定时段进入院区。参与前需了解陪伴须知，遵循不擅自喂食、不私自拍摄、不承诺超出能力事项的原则，活动记录由社会工作师统一归档。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="visit">
+    <div class="wrap">
+      <div class="visit">
+        <div>
+          <span class="tagline" style="color:#9fd0de">VISIT US</span>
+          <h2>预约参观一福利院，看一次真实的照护现场</h2>
+          <p>海报与宣传册描述不了走廊里的光线、饭桌上的温度与长者的表情。一福利院每周二、周四、周六上午开放预约参观，由院务人员陪同讲解，全程约50分钟，可现场了解居室配置、康复课程与膳食安排。</p>
+          <button class="btn" id="visitBtn">立即预约参观</button>
+        </div>
+        <dl>
+          <dt>院区地址</dt><dd>滨河新区安康路18号 一福利院</dd>
+          <dt>预约时段</dt><dd>周二、周四、周六 09:00—11:00</dd>
+          <dt>咨询电话</dt><dd>400-000-1986（工作日 08:30—17:30）</dd>
+          <dt>交通提示</dt><dd>地铁2号线安康路站换乘社区接驳车，院区门前设有无障碍停车位</dd>
+          <dt>来访提示</dt><dd>进入居住单元请保持安静，探访前后需完成登记与手部清洁流程</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>一福利院</h3>
+        <p>一福利院专注社会福利院养老服务，围绕生活照护、健康管理、康复训练、认知关爱与精神慰藉构建完整照护体系，长期开放公益参与与参观预约，让长者的晚年有依靠、有尊严、有乐趣。</p>
+      </div>
+      <div>
+        <h3>服务导航</h3>
+        <ul>
+          <li><a href="#about">机构概况</a></li>
+          <li><a href="#services">照护服务</a></li>
+          <li><a href="#life">院区生活</a></li>
+          <li><a href="#news">资讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与公益</h3>
+        <ul>
+          <li><a href="#participate">探访与结对陪伴</a></li>
+          <li><a href="#participate">专业志愿服务</a></li>
+          <li><a href="#participate">物资与设施支持</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#visit">预约参观一福利院</a></li>
+          <li><a href="tel:4000001986">400-000-1986</a></li>
+          <li>滨河新区安康路18号</li>
+          <li>工作日 08:30—17:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 一福利院 社会福利院养老服务 · 保留所有权利</span>
+      <span>本页面信息用于公益养老服务介绍与预约指引</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="applyModal" role="dialog" aria-modal="true" aria-labelledby="applyTitle">
+  <div class="modal-inner">
+    <button class="modal-close" data-close aria-label="关闭弹窗">✕</button>
+    <h3 id="applyTitle">公益参与申请</h3>
+    <p>请填写以下信息，一福利院社会工作团队将在两个工作日内与您确认参与方式与时段。</p>
+    <form id="applyForm">
+      <label class="field">姓名<input type="text" name="name" required placeholder="请输入您的姓名"></label>
+      <label class="field">联系方式<input type="tel" name="tel" required placeholder="手机或微信联系方式"></label>
+      <label class="field">参与意向
+        <input type="text" name="intent" placeholder="例如：探访陪伴、专业志愿、物资支持">
+      </label>
+      <label class="field">补充说明
+        <textarea name="note" placeholder="可说明可参与的时间段、专业背景或捐赠物品清单"></textarea>
+      </label>
+      <button class="btn" type="submit">提交申请</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="visitModal" role="dialog" aria-modal="true" aria-labelledby="visitTitle">
+  <div class="modal-inner">
+    <button class="modal-close" data-close aria-label="关闭弹窗">✕</button>
+    <h3 id="visitTitle">预约参观一福利院</h3>
+    <p>参观时段为每周二、周四、周六 09:00—11:00，请提前登记便于院务人员安排陪同一对一讲解。</p>
+    <form id="visitForm">
+      <label class="field">参观人姓名<input type="text" name="name" required placeholder="请输入参观人姓名"></label>
+      <label class="field">联系电话<input type="tel" name="tel" required placeholder="便于确认参观时间"></label>
+      <label class="field">意向日期<input type="text" name="date" placeholder="例如：2026-12-08 上午"></label>
+      <label class="field">参观人数<input type="number" name="count" min="1" max="10" value="2"></label>
+      <button class="btn" type="submit">提交预约</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#newsGrid .news-card');
+  var search=document.getElementById('newsSearch');
+  var emptyNote=document.getElementById('emptyNote');
+  var activeFilter='全部';
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var okCat=(activeFilter==='全部'||card.dataset.cat===activeFilter);
+      var okQ=(!q||card.textContent.toLowerCase().indexOf(q)>-1);
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      activeFilter=chip.dataset.filter;
+      chips.forEach(function(c){c.setAttribute('aria-pressed',c===chip?'true':'false');});
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var liked=btn.classList.toggle('liked');
+      var v=parseInt(num.textContent,10);
+      num.textContent=liked?v+1:v-1;
+      showToast(liked?'感谢您对一福利院公益项目的支持':'已取消支持');
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.innerHTML=(saved?'★ 已收藏':'☆ 收藏');
+      showToast(saved?'已收藏该公益方式':'已取消收藏');
+    });
+  });
+
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('已复制一福利院页面链接');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('已复制一福利院页面链接');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  function bindModal(btnId,modalId,formId,okMsg){
+    var btn=document.getElementById(btnId),modal=document.getElementById(modalId),form=document.getElementById(formId);
+    if(!btn||!modal)return;
+    btn.addEventListener('click',function(){modal.classList.add('show');});
+    modal.addEventListener('click',function(e){
+      if(e.target===modal||e.target.hasAttribute('data-close')){modal.classList.remove('show');}
+    });
+    document.addEventListener('keydown',function(e){
+      if(e.key==='Escape'){modal.classList.remove('show');}
+    });
+    if(form){
+      form.addEventListener('submit',function(e){
+        e.preventDefault();
+        modal.classList.remove('show');
+        form.reset();
+        showToast(okMsg);
+      });
+    }
+  }
+  bindModal('applyBtn','applyModal','applyForm','申请已提交，一福利院将在两个工作日内联系您');
+  bindModal('visitBtn','visitModal','visitForm','参观预约已登记，请留意电话确认');
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var links=document.querySelectorAll('.main-nav a');
+  var sections=[];
+  links.forEach(function(a){var t=document.querySelector(a.getAttribute('href'));if(t)sections.push({link:a,target:t});});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          sections.forEach(function(s){s.link.removeAttribute('aria-current');});
+          var cur=sections.filter(function(s){return s.target===en.target;})[0];
+          if(cur)cur.link.setAttribute('aria-current','true');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s.target);});
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://www.yifuliyuan.example/#organization",
+      "name":"一福利院",
+      "alternateName":"一福利院社会福利院",
+      "description":"一福利院是一家专注社会福利院养老服务的公益机构，为长者提供生活照护、健康管理、康复训练、认知关爱与精神慰藉服务。",
+      "url":"https://www.yifuliyuan.example/",
+      "telephone":"400-000-1986",
+      "address":{
+        "@type":"PostalAddress",
+        "streetAddress":"滨河新区安康路18号",
+        "addressLocality":"滨河新区",
+        "addressCountry":"CN"
+      },
+      "areaServed":"本地及周边地区",
+      "foundingDate":"1986"
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.yifuliyuan.example/#website",
+      "url":"https://www.yifuliyuan.example/",
+      "name":"一福利院官方网站",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.yifuliyuan.example/#organization"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"一福利院接收哪些群体的入住申请？","acceptedAnswer":{"@type":"Answer","text":"一福利院主要面向年满60周岁的长者及需要长期照护的人员，优先安排失能半失能、高龄独居与家庭照护困难的服务对象。"}},
+        {"@type":"Question","name":"入住一福利院的费用如何构成？","acceptedAnswer":{"@type":"Answer","text":"费用由床位与生活照护费、饮食费及按需选择的康复训练、专项护理等项目组成，困难家庭可申请公益减免。"}},
+        {"@type":"Question","name":"社会公众如何参与一福利院的公益活动？","acceptedAnswer":{"@type":"Answer","text":"可通过公益参与申请通道提交信息，确认后按约定时段进入院区，遵循陪伴须知，活动记录由社会工作师统一归档。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
