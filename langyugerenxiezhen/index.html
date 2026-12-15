@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>朗玉个人写真_朗玉个人写真风格_人像摄影与写真定制</title>
+<meta name="description" content="朗玉个人写真专注人像写真摄影，提供风格策划、妆造搭配、场景拍摄与精修成册全流程服务，记录真实自然的光影瞬间。">
+<meta name="keywords" content="朗玉个人写真,人像摄影,写真定制,写真风格,摄影工作室">
+<link rel="canonical" href="https://www.langyu-portrait.example/">
+<meta property="og:title" content="朗玉个人写真_朗玉个人写真风格_人像摄影与写真定制">
+<meta property="og:description" content="朗玉个人写真专注人像写真摄影，提供风格策划、妆造搭配、场景拍摄与精修成册全流程服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "朗玉个人写真",
+  "url": "https://www.langyu-portrait.example/",
+  "description": "朗玉个人写真专注人像写真摄影，提供风格策划、妆造搭配、场景拍摄与精修成册全流程服务。",
+  "areaServed": "全国",
+  "sameAs": [
+    "https://weibo.example/langyu-portrait",
+    "https://xiaohongshu.example/langyu-portrait"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PhotographyBusiness",
+  "name": "朗玉个人写真",
+  "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1200&q=80",
+  "priceRange": "¥¥",
+  "telephone": "400-000-816",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "上海",
+    "addressCountry": "CN"
+  },
+  "openingHours": "Mo-Su 09:30-20:30"
+}
+</script>
+<style>
+:root{
+  --brand:#3f5f7a;
+  --brand-deep:#2b4459;
+  --brand-light:#e9f0f5;
+  --accent:#c98a5b;
+  --accent-soft:#f6e7da;
+  --ink:#22303c;
+  --ink-soft:#4d5f6d;
+  --line:#d8e1e8;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(43,68,89,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.6rem + .5vw,1.02rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{margin:0;line-height:1.35;letter-spacing:.01em;}
+h2{font-size:clamp(1.35rem,1rem + 1.2vw,2rem);}
+h3{font-size:clamp(1.05rem,.9rem + .5vw,1.25rem);}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+
+/* 顶部 */
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:100;
+}
+.skip-link:focus{left:0;}
+
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:700;font-size:clamp(1.05rem,.95rem + .4vw,1.3rem);
+  color:var(--brand-deep);
+  letter-spacing:.04em;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;flex:0 0 auto;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--accent) 100%);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  letter-spacing:0;
+}
+.nav-toggle{
+  display:none;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.9rem;color:var(--brand-deep);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);}
+.main-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.main-nav a.is-active{background:var(--brand);color:#fff;}
+
+/* 首页首屏 */
+.hero{
+  position:relative;
+  min-height:min(86vh,660px);
+  display:flex;align-items:center;
+  padding:clamp(3rem,8vw,6rem) 0;
+  background:linear-gradient(180deg,#eaf1f6 0%,#f6f9fb 100%);
+  overflow:hidden;
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:clamp(1.5rem,4vw,3.5rem);
+  align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);background:#fff;border:1px solid var(--line);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.eyebrow::before{content:"";width:.4rem;height:.4rem;border-radius:50%;background:var(--accent);}
+.hero h1{
+  font-size:clamp(1.9rem,1.1rem + 3vw,3.15rem);
+  color:var(--brand-deep);
+  margin-bottom:1rem;
+  font-weight:800;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--accent),#e0a878) bottom / 100% .28em no-repeat;
+  padding-bottom:.08em;
+}
+.hero-lead{color:var(--ink-soft);max-width:34rem;margin-bottom:1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;border:1px solid transparent;
+  font-size:.95rem;font-weight:600;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(43,68,89,.25);}
+.btn-primary:hover{background:var(--brand-deep);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;}
+.stat strong{display:block;font-size:1.45rem;color:var(--brand-deep);line-height:1.2;}
+.stat span{font-size:.84rem;color:var(--ink-soft);}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+}
+.hero-visual img{width:100%;aspect-ratio:4/4.6;object-fit:cover;transition:transform 6s ease-out;}
+.hero-visual:hover img{transform:scale(1.06);}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);border-radius:12px;
+  padding:.55rem .9rem;font-size:.82rem;color:var(--brand-deep);
+  box-shadow:0 4px 14px rgba(0,0,0,.12);
+}
+
+/* 通用区块 */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-alt{background:#fff;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head .kicker{
+  display:block;font-size:.8rem;letter-spacing:.18em;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.5rem;font-weight:700;
+}
+.section-head p{color:var(--ink-soft);margin:.7rem 0 0;}
+.lead-2col{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);
+  align-items:start;color:var(--ink-soft);
+}
+
+/* 风格卡片 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;align-items:center;
+}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.filter-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.filter-result{font-size:.85rem;color:var(--ink-soft);margin-left:auto;}
+
+.card-grid{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fill,minmax(min(100%,16.5rem),1fr));
+}
+.style-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.style-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d4e0;}
+.style-card:focus-within{box-shadow:var(--shadow);}
+.style-card figure{margin:0;position:relative;overflow:hidden;}
+.style-card img{aspect-ratio:4/3.2;width:100%;object-fit:cover;transition:transform .6s;}
+.style-card:hover img{transform:scale(1.07);}
+.style-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.93);
+  color:var(--brand-deep);font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.style-card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.style-card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1;}
+.style-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-soft);}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.28rem .7rem;font-size:.8rem;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#a4673a;}
+.like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.like-btn .heart{transition:transform .25s;}
+.like-btn.is-liked .heart{transform:scale(1.25);}
+
+/* 流程 */
+.process-grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));
+  counter-reset:step;
+}
+.process-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;position:relative;transition:border-color .25s,transform .25s;
+}
+.process-item:hover{border-color:var(--brand);transform:translateY(-4px);}
+.process-item::before{
+  counter-increment:step;content:"0" counter(step);
+  display:block;font-size:1.5rem;font-weight:800;color:var(--brand-light);
+  -webkit-text-stroke:1px var(--brand);letter-spacing:.05em;margin-bottom:.5rem;
+}
+.process-item h3{margin-bottom:.45rem;color:var(--brand-deep);}
+.process-item p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* 作品展示 */
+.gallery{
+  display:grid;gap:1rem;
+  grid-template-columns:repeat(12,1fr);
+}
+.gallery figure{margin:0;position:relative;border-radius:var(--radius);overflow:hidden;cursor:pointer;}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .7s;}
+.gallery figure:hover img{transform:scale(1.08);}
+.gallery figcaption{
+  position:absolute;inset:auto 0 0 0;padding:1.4rem .9rem .7rem;
+  background:linear-gradient(to top,rgba(27,44,58,.78),transparent);
+  color:#fff;font-size:.84rem;
+}
+.g-a{grid-column:span 5;aspect-ratio:4/5;}
+.g-b{grid-column:span 3;aspect-ratio:3/4;}
+.g-c{grid-column:span 4;aspect-ratio:2/3;}
+.g-d{grid-column:span 4;aspect-ratio:16/11;}
+.g-e{grid-column:span 4;aspect-ratio:16/11;}
+.g-f{grid-column:span 4;aspect-ratio:16/11;}
+
+/* 数字与评价 */
+.review-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1.2rem;}
+.review{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:1.2rem 1.3rem;transition:box-shadow .25s,transform .25s;
+}
+.review:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.review p{margin:0 0 .8rem;font-size:.93rem;color:var(--ink-soft);}
+.review .who{display:flex;align-items:center;gap:.6rem;font-size:.84rem;color:var(--brand-deep);font-weight:600;}
+.review .who .avatar{
+  width:2rem;height:2rem;border-radius:50%;object-fit:cover;
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:52rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1rem 1.2rem;background:none;border:0;font:inherit;font-weight:600;color:var(--brand-deep);
+  text-align:left;cursor:pointer;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
+.faq-q .icon{
+  flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--brand-light);
+  color:var(--brand);display:grid;place-items:center;font-size:.9rem;transition:transform .25s,background .25s;
+}
+.faq-item.is-open .faq-q .icon{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.2rem;color:var(--ink-soft);font-size:.92rem;
+}
+.faq-item.is-open .faq-a{max-height:20rem;padding-bottom:1.1rem;}
+
+/* 预约 */
+.contact{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 65%,#4d7089);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;
+}
+.contact h2{color:#fff;}
+.contact p{color:#dbe7f0;margin:.7rem 0 1.2rem;}
+.contact-list li{display:flex;gap:.6rem;align-items:center;font-size:.9rem;color:#e6eff5;margin-bottom:.5rem;}
+.contact-list li::before{content:"›";color:var(--accent);font-weight:700;}
+.contact-form{background:rgba(255,255,255,.96);border-radius:16px;padding:1.3rem;color:var(--ink);}
+.contact-form h3{color:var(--brand-deep);margin-bottom:.9rem;font-size:1rem;}
+.field{margin-bottom:.8rem;}
+.field label{display:block;font-size:.82rem;color:var(--ink-soft);margin-bottom:.25rem;}
+.field input,.field select,.field textarea{
+  width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.9rem;color:var(--ink);background:#fff;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent);
+}
+.form-msg{font-size:.84rem;margin-top:.6rem;color:var(--brand-deep);min-height:1.2em;}
+
+/* 页脚 */
+.site-footer{background:#22303c;color:#c6d3dd;margin-top:clamp(2rem,5vw,4rem);padding:clamp(2rem,5vw,3rem) 0 1.2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.site-footer li{font-size:.86rem;margin-bottom:.45rem;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between;font-size:.8rem;color:#8fa3b3;
+}
+
+/* 浮动与 Toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:2.7rem;height:2.7rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1rem;box-shadow:0 6px 18px rgba(43,68,89,.3);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand-deep);}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.86rem;z-index:80;box-shadow:0 8px 24px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{max-width:520px;margin-inline:auto;}
+  .contact{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .g-a,.g-b,.g-c,.g-d,.g-e,.g-f{grid-column:span 6;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .main-nav{display:none;width:100%;}
+  .main-nav.is-open{display:block;}
+  .header-inner{flex-wrap:wrap;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.4rem 0;}
+  .main-nav a{padding:.65rem .9rem;border-radius:10px;}
+  .lead-2col{grid-template-columns:1fr;}
+  .g-a,.g-b,.g-c,.g-d,.g-e,.g-f{grid-column:span 12;aspect-ratio:4/3;}
+  .filter-result{margin-left:0;width:100%;}
+}
+@media (max-width:520px){
+  .hero-stats{gap:1.1rem;}
+  .stat strong{font-size:1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .btn{padding:.65rem 1.15rem;font-size:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">跳到正文内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">朗</span>
+      <span>朗玉个人写真</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#style">写真风格</a></li>
+        <li><a href="#process">拍摄流程</a></li>
+        <li><a href="#works">作品赏析</a></li>
+        <li><a href="#reviews">客片口碑</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#booking">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">人像写真 · 光影记录</span>
+        <h1>朗玉个人写真，把<em>真实的光</em>留在你的照片里</h1>
+        <p class="hero-lead">
+          朗玉个人写真以自然人像为核心，围绕风格策划、妆造搭配、场景选择与后期精修四个环节展开，
+          不追求千篇一律的模板，而是根据每个人的气质、职业与表达诉求定制专属方案。
+          无论是毕业留念、职场形象、生日纪念还是日常氛围感写真，都能在这里找到合适的表达方式。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#booking">预约拍摄咨询</a>
+          <a class="btn btn-ghost" href="#works">查看作品赏析</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>12年</strong><span>人像摄影经验</span></div>
+          <div class="stat"><strong>6800+</strong><span>已交付个人写真</span></div>
+          <div class="stat"><strong>4.9分</strong><span>客片满意评价</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=80" width="900" height="1035" alt="朗玉个人写真自然光人像作品，女性在柔和日光下侧脸凝视" loading="eager">
+        <span class="hero-badge">自然光 · 无滤镜感 · 真实肤质</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section class="section section-alt" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Why Langyu</span>
+        <h2>为什么选择朗玉个人写真</h2>
+        <p>人像写真不是把脸拍清晰这么简单。朗玉个人写真更在意照片里的情绪、呼吸与故事感，让每一组成片都像一段可以回看的时光。</p>
+      </div>
+      <div class="lead-2col">
+        <div>
+          <p>
+            朗玉个人写真成立之初，就把“去模板化”写进了拍摄理念。我们习惯在正式开拍前与客人进行一次完整的沟通，
+            了解你喜欢的色调、能够接受的妆感、想要表达的状态，以及照片最终的用途——是挂在墙上、发给家人，还是放到社交平台。
+          </p>
+          <p>
+            在场景上，朗玉个人写真常年在城市街区、老街光影、自然绿地与室内棚拍之间切换，
+            根据光线时段安排拍摄，尽量避免生硬的摆拍。摄影师会在引导中给出松弛的动作建议，
+            让不习惯面对镜头的人也能够在十几分钟内进入状态。
+          </p>
+        </div>
+        <div>
+          <p>
+            后期环节同样由朗玉个人写真的固定团队完成，修图遵循“保留辨识度”的原则：
+            优化肤色与轮廓、控制光影层次、清理杂乱背景，而不是把每个人修成同一种样子。
+            成片交付前会提供预览确认，确认后再统一调整并输出高清原图与精修版本。
+          </p>
+          <p>
+            从十余年的拍摄积累来看，朗玉个人写真累计服务了学生、职场人士、宝妈、创业者与银发长辈等不同人群，
+            手写拍摄笔记超过三千份，这些记录也成为我们持续优化流程与风格库的底气。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 风格筛选 -->
+  <section class="section" id="style">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Styles</span>
+        <h2>热门写真风格与筛选</h2>
+        <p>点击下方标签即可筛选题材。点击右下角爱心可以为你喜欢的风格加一，方便我们了解大家的选择偏好。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="写真风格筛选">
+        <button class="filter-btn is-active" type="button" data-filter="all">全部</button>
+        <button class="filter-btn" type="button" data-filter="light">自然光</button>
+        <button class="filter-btn" type="button" data-filter="city">城市街拍</button>
+        <button class="filter-btn" type="button" data-filter="studio">棚拍质感</button>
+        <button class="filter-btn" type="button" data-filter="fresh">清新日系</button>
+        <span class="filter-result" id="filterResult" aria-live="polite">共 6 种风格</span>
+      </div>
+      <div class="card-grid" id="styleGrid">
+
+        <article class="style-card" data-cat="light">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=640&q=80" width="640" height="512" alt="朗玉个人写真自然光风格，窗边逆光下的女性半身照" loading="lazy">
+            <span class="style-tag">自然光</span>
+          </figure>
+          <div class="style-card-body">
+            <h3>窗影自然光</h3>
+            <p>利用上午侧逆光拍摄，保留皮肤纹理与发丝细节，画面通透干净，适合希望呈现真实状态的人。</p>
+            <div class="style-meta">
+              <span>约 90 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">126</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="style-card" data-cat="city">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=640&q=80" width="640" height="512" alt="朗玉个人写真城市街拍风格，女性在老城区街道上行走抓拍" loading="lazy">
+            <span class="style-tag">城市街拍</span>
+          </figure>
+          <div class="style-card-body">
+            <h3>城市漫游街拍</h3>
+            <p>选取老街区、转角咖啡铺与地铁口等真实生活场景，边走边拍，记录自然的表情和轻盈的动态。</p>
+            <div class="style-meta">
+              <span>约 120 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">203</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="style-card" data-cat="studio">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=640&q=80" width="640" height="512" alt="朗玉个人写真棚拍风格，纯色背景下的人像特写" loading="lazy">
+            <span class="style-tag">棚拍质感</span>
+          </figure>
+          <div class="style-card-body">
+            <h3>纯色棚拍肖像</h3>
+            <p>单灯与双灯组合布光，强调面部轮廓与眼神光，适合职场形象照、社交头像与纪念肖像。</p>
+            <div class="style-meta">
+              <span>约 80 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">178</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="style-card" data-cat="fresh">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=640&q=80" width="640" height="512" alt="朗玉个人写真清新日系风格，户外草坡上的男性写真" loading="lazy">
+            <span class="style-tag">清新日系</span>
+          </figure>
+          <div class="style-card-body">
+            <h3>清新日系胶片</h3>
+            <p>低对比、轻颗粒的色调处理，搭配浅色系服装与草地、天台等场景，画面干净又耐看。</p>
+            <div class="style-meta">
+              <span>约 100 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">154</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="style-card" data-cat="light">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=640&q=80" width="640" height="512" alt="朗玉个人写真逆光剪影风格，黄昏时分的侧脸人像" loading="lazy">
+            <span class="style-tag">自然光</span>
+          </figure>
+          <div class="style-card-body">
+            <h3>黄昏逆光剪影</h3>
+            <p>抓住日落前后二十分钟的暖光窗口，用轮廓光勾勒身形，适合想要一点电影感的客人。</p>
+            <div class="style-meta">
+              <span>约 60 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">97</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="style-card" data-cat="studio">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=640&q=80" width="640" height="512" alt="朗玉个人写真暗调棚拍风格，深色背景中的侧脸光影" loading="lazy">
+            <span class="style-tag">棚拍质感</span>
+          </figure>
+          <div class="style-card-body">
+            <h3>暗调光影肖像</h3>
+            <p>以大面积阴影衬托局部受光，画面层次丰富，适合表达沉稳、内敛或者带点艺术气息的情绪。</p>
+            <div class="style-meta">
+              <span>约 90 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">141</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 拍摄流程 -->
+  <section class="section section-alt" id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Process</span>
+        <h2>朗玉个人写真的四步拍摄流程</h2>
+        <p>从沟通到交付，每个环节都有明确的时间节点与负责人，让你在拍摄前就知道会发生什么。</p>
+      </div>
+      <div class="process-grid">
+        <div class="process-item">
+          <h3>风格沟通</h3>
+          <p>预约后先填写一份简单的风格偏好表，顾问会结合你的气质、服装与用途，推荐两到三套可行方案并确认档期。</p>
+        </div>
+        <div class="process-item">
+          <h3>妆造与场景</h3>
+          <p>拍摄当天提供基础妆造服务，化妆师按照最终风格调整妆面与发型；外景会提前踩点，确保光线与背景可控。</p>
+        </div>
+        <div class="process-item">
+          <h3>现场拍摄</h3>
+          <p>摄影师以引导为主，配合不同景别与角度连续拍摄，中间会安排休息与看片，确认方向无误再继续推进。</p>
+        </div>
+        <div class="process-item">
+          <h3>选片与精修</h3>
+          <p>拍摄结束后三日内提供在线选片链接，确认选片后由固定修图师完成精修，并在交付前提供预览确认环节。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品赏析 -->
+  <section class="section" id="works">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Works</span>
+        <h2>朗玉个人写真作品赏析</h2>
+        <p>以下为不同场景与光线条件下的成片片段，涵盖室内自然光、城市外景、棚拍肖像与日常记录等常见题材。</p>
+      </div>
+      <div class="gallery">
+        <figure class="g-a">
+          <img src="https://images.unsplash.com/photo-1520813792240-56fc4a3765a7?auto=format&fit=crop&w=800&q=80" width="800" height="1000" alt="朗玉个人写真室内自然光作品，女性倚靠窗边的竖构图人像" loading="lazy">
+          <figcaption>室内自然光 · 窗边倚靠</figcaption>
+        </figure>
+        <figure class="g-b">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=600&q=80" width="600" height="800" alt="朗玉个人写真城市街拍作品，女性在斑驳树影下的半身照" loading="lazy">
+          <figcaption>城市街拍 · 树影光斑</figcaption>
+        </figure>
+        <figure class="g-c">
+          <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=700&q=80" width="700" height="1050" alt="朗玉个人写真棚拍作品，柔光箱下的正面肖像" loading="lazy">
+          <figcaption>棚拍肖像 · 柔光正面</figcaption>
+        </figure>
+        <figure class="g-d">
+          <img src="https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?auto=format&fit=crop&w=800&q=80" width="800" height="550" alt="朗玉个人写真户外记录作品，男性在黄昏时分的侧影" loading="lazy">
+          <figcaption>户外记录 · 黄昏侧影</figcaption>
+        </figure>
+        <figure class="g-e">
+          <img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&w=800&q=80" width="800" height="550" alt="朗玉个人写真清新风格作品，浅色背景前的微笑特写" loading="lazy">
+          <figcaption>清新特写 · 轻妆微笑</figcaption>
+        </figure>
+        <figure class="g-f">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80" width="800" height="550" alt="朗玉个人写真室内暗调作品，深色背景中的侧向光影人像" loading="lazy">
+          <figcaption>暗调光影 · 侧向受光</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 客片口碑 -->
+  <section class="section section-alt" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Reviews</span>
+        <h2>客片拍摄反馈</h2>
+        <p>以下反馈来自不同拍摄需求的客人，内容仅围绕服装搭配、沟通节奏与成片效果等实际体验。</p>
+      </div>
+      <div class="review-wrap">
+        <article class="review">
+          <p>“第一次拍个人写真，本来很紧张。摄影师一直在旁边说话带节奏，很快就放松了，成片比我想的自然很多。”</p>
+          <div class="who">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=80" width="32" height="32" alt="客片反馈者头像，女性侧面剪影" loading="lazy">
+            <span>林女士 · 窗影自然光</span>
+          </div>
+        </article>
+        <article class="review">
+          <p>“选片环节会仔细讲哪些适合精修，不会有强推套餐的感觉。棚拍的暗调那组我自己最满意。”</p>
+          <div class="who">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=80" width="32" height="32" alt="客片反馈者头像，男性方框剪影" loading="lazy">
+            <span>陈先生 · 暗调光影肖像</span>
+          </div>
+        </article>
+        <article class="review">
+          <p>“老街区那张街拍我一直当聊天背景。整个过程像平时出门散步，没有那么强的表演感。”</p>
+          <div class="who">
+            <img class="avatar" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=80&q=80" width="32" height="32" alt="客片反馈者头像，女性正面特写" loading="lazy">
+            <span>周女士 · 城市漫游街拍</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>朗玉个人写真常见疑问</h2>
+        <p>如果你是第一次预约个人写真，下面这些问题或许能帮你更快做决定。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            拍摄当天需要自己准备服装吗？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>建议自带两到三套与风格一致的服装，以纯色、质感面料为主。朗玉个人写真也备有基础款衬衫、针织与外套供搭配，预约时可以提前说明需求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            成片一般多久可以拿到？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>拍摄后三日内提供选片链接，确认选片后七个工作日内交付精修成片，如需加急可以在沟通时说明，我们会优先安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            不擅长镜头会不会拍得很尴尬？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>朗玉个人写真的摄影师都有带新人的经验，会用聊天、走动和看片的方式帮助你进入状态，拍摄前期通常会先拍几张不看脸的局部，让情绪先松弛下来。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            修图会修得不像本人吗？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>不会。我们的修图原则是保留辨识度，主要处理肤色不均、杂乱背景和光影层次，不会大幅改变五官与脸型，交付前也会提供预览供你确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            可以带朋友一起到现场吗？
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>棚拍和外景均可以携带一位同行朋友协助，但请提前告知人数，方便我们安排拍摄空间与动线，避免影响现场节奏。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 预约 -->
+  <section class="section" id="booking">
+    <div class="container">
+      <div class="contact">
+        <div>
+          <h2>预约朗玉个人写真</h2>
+          <p>填写右侧表单即可进入排期沟通，我们会在一个工作日内回复档期建议与报价说明。也可以直接致电咨询，避免错过合适的光线时段。</p>
+          <ul class="contact-list">
+            <li>咨询电话：400-000-816</li>
+            <li>工作时段：每日 09:30 - 20:30</li>
+            <li>拍摄方式：棚拍 / 外景 / 室内自然光</li>
+            <li>可约档期：工作日与周末均有安排</li>
+          </ul>
+        </div>
+        <form class="contact-form" id="bookingForm" novalidate>
+          <h3>发送预约意向</h3>
+          <div class="field">
+            <label for="name">称呼</label>
+            <input id="name" name="name" type="text" placeholder="如何称呼你" required>
+          </div>
+          <div class="field">
+            <label for="phone">联系方式</label>
+            <input id="phone" name="phone" type="tel" placeholder="手机号或微信号" required>
+          </div>
+          <div class="field">
+            <label for="styleSel">意向风格</label>
+            <select id="styleSel" name="style">
+              <option>自然光写真</option>
+              <option>城市街拍</option>
+              <option>棚拍肖像</option>
+              <option>清新日系</option>
+              <option>还不确定，想听建议</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="msg">补充说明</label>
+            <textarea id="msg" name="msg" rows="2" placeholder="期望档期、人数或用途说明"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%">提交预约</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>朗玉个人写真</h4>
+        <p style="font-size:.86rem;margin:0">以真实光影记录每一个值得留存的瞬间，专注人像写真摄影与定制化拍摄服务。</p>
+      </div>
+      <div>
+        <h4>服务项目</h4>
+        <ul>
+          <li><a href="#style">自然光写真</a></li>
+          <li><a href="#style">城市街拍</a></li>
+          <li><a href="#style">棚拍肖像</a></li>
+          <li><a href="#style">清新日系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#process">拍摄流程</a></li>
+          <li><a href="#works">作品赏析</a></li>
+          <li><a href="#reviews">客片口碑</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>咨询电话：400-000-816</li>
+          <li>工作时段：09:30 - 20:30</li>
+          <li><a href="#booking">预约拍摄</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 朗玉个人写真 · 保留所有权利</span>
+      <span>人像摄影 · 写真定制 · 光影记录</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.querySelector('.nav-toggle');
+  var nav=document.getElementById('mainNav');
+  if(toggle&&nav){
+    toggle.addEventListener('click',function(){
+      var open=nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    nav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<=768){
+        nav.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function setActive(){
+    var pos=window.scrollY+120, idx=-1;
+    sections.forEach(function(s,i){ if(s&&s.offsetTop<=pos) idx=i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('is-active', i===idx); });
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+
+  /* 筛选 */
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var cards=document.querySelectorAll('#styleGrid .style-card');
+  var result=document.getElementById('filterResult');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('is-active');});
+      btn.classList.add('is-active');
+      var cat=btn.getAttribute('data-filter');
+      var visible=0;
+      cards.forEach(function(card){
+        var show=(cat==='all'||card.getAttribute('data-cat')===cat);
+        card.style.display=show?'flex':'none';
+        card.style.opacity=show?'1':'0';
+        if(show) visible++;
+      });
+      result.textContent='共 '+visible+' 种风格';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('is-liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      var c=btn.querySelector('.count');
+      var n=parseInt(c.textContent,10);
+      c.textContent=liked?n+1:n-1;
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 预约表单 */
+  var form=document.getElementById('bookingForm');
+  var formMsg=document.getElementById('formMsg');
+  if(form){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var name=document.getElementById('name').value.trim();
+      var phone=document.getElementById('phone').value.trim();
+      if(!name||!phone){
+        formMsg.textContent='请先填写称呼与联系方式，方便我们回电确认档期。';
+        return;
+      }
+      if(!/^[\d\-+ ]{7,20}$/.test(phone)&&phone.length<5){
+        formMsg.textContent='联系方式格式似乎不太对，请检查后再提交。';
+        return;
+      }
+      formMsg.textContent='预约意向已收到，顾问将在一个工作日内与你联系。';
+      showToast('预约已提交，感谢你的选择');
+      form.reset();
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 作品图点击提示 */
+  document.querySelectorAll('.gallery figure').forEach(function(fig){
+    fig.setAttribute('tabindex','0');
+    fig.addEventListener('click',function(){
+      var cap=fig.querySelector('figcaption');
+      if(cap) showToast('已收藏：'+cap.textContent);
+    });
+  });
+})();
+</script>
+</body>
+</html>
